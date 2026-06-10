@@ -1,0 +1,13 @@
+{
+  "name": "rag-embedding-movie-search",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.38.2",
+    "dotenv": "^16.4.5",
+    "openai": "4.12.3"
+  }
+}
